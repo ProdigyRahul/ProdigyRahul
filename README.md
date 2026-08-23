@@ -22,7 +22,7 @@
 
 ## projects
 
-- **[edgely](https://edgelyai.com)** - intelligent meeting assistant with real-time transcription and ai-powered summaries (sold)
+- **edgely** - intelligent meeting assistant with real-time transcription and ai-powered summaries (sold)
 - **[flowdex](https://flowdex.vercel.app)** - ai project blueprint generator for cursor, windsurf, and claude code
 - **[salhakar](https://salhakar.com)** - ai-powered legal research platform for lawyers
 - **[instapitch](https://github.com/ProdigyRahul/instapitch/)** - ai-powered pitch deck and presentation generator
