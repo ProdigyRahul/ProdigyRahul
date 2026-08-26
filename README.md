@@ -41,13 +41,22 @@
 
 ---
 
-## github analytics
+## github
 
 <p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=ProdigyRahul&show_icons=true&hide_border=true&count_private=true&theme=default" height="165" alt="github stats" />
-  <img src="https://streak-stats.demolab.com?user=ProdigyRahul&hide_border=true&theme=default" height="165" alt="github streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=ProdigyRahul&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=00000000&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" />
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=ProdigyRahul&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=00000000&title_color=0969da&text_color=24292f&icon_color=0969da" height="165" alt="github stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api/top-langs?username=ProdigyRahul&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=58a6ff&text_color=c9d1d9" />
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs?username=ProdigyRahul&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=0969da&text_color=24292f" height="165" alt="top languages" />
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ProdigyRahul&bg_color=ffffff&color=24292f&line=0969da&point=1f6feb&area=true&hide_border=true" alt="activity graph" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://ghchart.rshah.org/58a6ff/ProdigyRahul" />
+    <img src="https://ghchart.rshah.org/0969da/ProdigyRahul" alt="contribution graph" width="100%" />
+  </picture>
 </p>
