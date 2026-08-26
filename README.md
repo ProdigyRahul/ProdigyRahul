@@ -46,11 +46,15 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=ProdigyRahul&show_icons=true&hide_border=true&count_private=true&bg_color=00000000&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" />
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=ProdigyRahul&show_icons=true&hide_border=true&count_private=true&bg_color=00000000&title_color=0969da&text_color=24292f&icon_color=0969da" width="49%" alt="github stats" />
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=ProdigyRahul&show_icons=true&hide_border=true&count_private=true&bg_color=00000000&title_color=0969da&text_color=24292f&icon_color=0969da" width="47%" alt="github stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ProdigyRahul/ProdigyRahul/main/assets/divider-dark.svg" />
+    <img src="https://raw.githubusercontent.com/ProdigyRahul/ProdigyRahul/main/assets/divider-light.svg" height="165" alt="" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats-salesp07.vercel.app/?user=ProdigyRahul&hide_border=true&background=00000000&stroke=30363d&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&currStreakNum=c9d1d9&sideLabels=c9d1d9&sideNums=c9d1d9&dates=8b949e" />
-    <img src="https://github-readme-streak-stats-salesp07.vercel.app/?user=ProdigyRahul&hide_border=true&background=00000000&stroke=30363d&ring=0969da&fire=0969da&currStreakLabel=0969da&currStreakNum=24292f&sideLabels=24292f&sideNums=24292f&dates=8b949e" width="49%" alt="github streak" />
+    <img src="https://github-readme-streak-stats-salesp07.vercel.app/?user=ProdigyRahul&hide_border=true&background=00000000&stroke=30363d&ring=0969da&fire=0969da&currStreakLabel=0969da&currStreakNum=24292f&sideLabels=24292f&sideNums=24292f&dates=8b949e" width="47%" alt="github streak" />
   </picture>
 </p>
 
