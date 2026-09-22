@@ -3,8 +3,8 @@
 <p align="center">i am just a tech</p>
 
 <p align="center">
-  <a href="https://rahul.edgelyai.com">portfolio</a> &nbsp;·&nbsp;
-  <a href="https://rahulmistry.in">portfolio 2</a> &nbsp;·&nbsp;
+  <a href="https://rahulmistry.in">portfolio</a> &nbsp;·&nbsp;
+  <a href="https://rahul.edgelyai.com">portfolio 2</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/mistryrahul/">linkedin</a> &nbsp;·&nbsp;
   <a href="https://github.com/ProdigyRahul">github</a> &nbsp;·&nbsp;
   <a href="https://medium.com/@rahulmistry032">medium</a> &nbsp;·&nbsp;
@@ -30,8 +30,8 @@
 - **[clearbreath](https://github.com/ProdigyRahul/clearbreath)** - free, open-source pranayama and breathing app
 - **[onepay](https://github.com/ProdigyRahul/onepay)** - fintech app simplifying payments and financial freedom
 - **[interview-genie](https://github.com/ProdigyRahul/Interview-Genie)** - ai-powered interview preparation and coaching platform
-- **[portfolio](https://rahulmistry.in)** - personal portfolio with writing and project showcase
-- **[portfolio 2](https://rahul.edgelyai.com)** - professional portfolio
+- **[portfolio](https://rahulmistry.in)** - main portfolio with work, projects and writing
+- **[portfolio 2](https://rahul.edgelyai.com)** - minimal portfolio with writing
 - **meeting monitor** - ai note taker that auto-joins meetings, transcribes, and summarizes
 - **[charusat-innovates](https://github.com/ProdigyRahul/Charusat-Innovates)** - student innovation showcase at charusat
 - **[mentorship](https://github.com/ProdigyRahul/MentoRship)** - mentorship platform with mentor matching, live sessions, and webrtc calls
