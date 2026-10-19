@@ -38,6 +38,8 @@
 - **[sevika](https://github.com/ProdigyRahul/Sevika)** - volunteer management platform bridging ngos and social impact workers
 - **[eldermate](https://github.com/ProdigyRahul/Eldermate)** - connecting elderly individuals with young adults offering assistance
 - **[safeguardher](https://github.com/ProdigyRahul/safeguardher)** - women's safety mobile app with friend tracking and emergency alerts
+- **[dotvim](https://github.com/ProdigyRahul/dotvim)** - neovim config for typescript and react, lsp-first
+- **[dotfiles](https://github.com/ProdigyRahul/dotfiles)** - cachyos + hyprland, tmux, ghostty and terminal setup
 
 ---
 
