@@ -16,7 +16,7 @@
 
 ## tech stack
 
-<img src="https://skillicons.dev/icons?i=ts,js,py,go,react,next,tailwind,nodejs,express,postgres,redis,mongodb,docker,aws,git,figma,vscode&perline=9" />
+<img src="https://skillicons.dev/icons?i=ts,js,py,go,react,next,tailwind,nodejs,bun,express,postgres,redis,mongodb,docker,aws,vercel,cloudflare,git,linux,neovim,figma,vscode&perline=11" />
 
 ---
 
