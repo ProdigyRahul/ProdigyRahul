@@ -47,8 +47,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=ProdigyRahul&show_icons=true&hide_border=true&count_private=true&bg_color=00000000&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" />
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=ProdigyRahul&show_icons=true&hide_border=true&count_private=true&bg_color=00000000&title_color=0969da&text_color=24292f&icon_color=0969da" width="47%" alt="github stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=ProdigyRahul&show_icons=true&hide_border=true&count_private=true&bg_color=00000000&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" />
+    <img src="https://github-stats-extended.vercel.app/api?username=ProdigyRahul&show_icons=true&hide_border=true&count_private=true&bg_color=00000000&title_color=0969da&text_color=24292f&icon_color=0969da" width="47%" alt="github stats" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ProdigyRahul/ProdigyRahul/main/assets/divider-dark.svg" />
